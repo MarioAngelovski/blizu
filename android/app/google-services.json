@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "81016219391",
+    "project_id": "blizu-f87d1",
+    "storage_bucket": "blizu-f87d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:81016219391:android:92d1485df2c1914e6d8eca",
+        "android_client_info": {
+          "package_name": "mk.ukim.finki.blizu"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC2Vy8Rqy6ReaxCDMWVd4XUAymfig23E0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

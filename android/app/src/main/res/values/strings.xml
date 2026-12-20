@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Близу</string>
+    <!-- Сменете го со името на модулот на вашиот тим -->
+    <string name="module_name">Најава и профил</string>
+    <string name="tagline">Тука сме за Вас.</string>
+
+    <string name="login_title">Најава</string>
+    <string name="login_subtitle">Најавете се со вашата е-пошта.</string>
+    <string name="login_action">Најави се</string>
+    <string name="login_no_account">Немате профил?</string>
+    <string name="login_go_register">Направи профил</string>
+
+    <string name="register_title">Нов профил</string>
+    <string name="register_subtitle">Пополнете ги податоците за да продолжите.</string>
+    <string name="register_action">Направи профил</string>
+    <string name="register_have_account">Веќе имате профил?</string>
+    <string name="register_go_login">Најави се</string>
+
+    <string name="field_name">Име и презиме</string>
+    <string name="field_email">Е-пошта</string>
+    <string name="field_password">Лозинка</string>
+    <string name="field_password_confirm">Потврди лозинка</string>
+    <string name="password_show">Прикажи</string>
+    <string name="password_hide">Сокриј</string>
+
+    <string name="error_name_empty">Внесете име и презиме.</string>
+    <string name="error_email_invalid">Внесете валидна е-пошта.</string>
+    <string name="error_password_short">Лозинката мора да има најмалку 6 знаци.</string>
+    <string name="error_password_mismatch">Лозинките не се совпаѓаат.</string>
+
+    <string name="home_greeting">Добредојдовте, %1$s</string>
+    <string name="home_subtitle">Што сакате да направите денес?</string>
+    <string name="home_tile_reminders">Потсетници</string>
+    <string name="home_tile_contacts">Контакти</string>
+    <string name="home_tile_profile">Профил</string>
+    <string name="home_tile_sos">Повикај помош</string>
+    <string name="home_coming_soon">Оваа функција доаѓа наскоро.</string>
+    <string name="logout">Одјави се</string>
+</resources>
